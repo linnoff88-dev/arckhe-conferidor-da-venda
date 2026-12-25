@@ -1,14 +1,14 @@
 # Conferidor da venda: el truco de la tablet, qué es verdad y dónde está el riesgo
 
-[![Conferidor da venda](guia/assets/banner-es.jpg)](https://inematds.github.io/conferidor-da-venda/guia/es/)
+[![Conferidor da venda](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/conferidor-da-venda/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/guia/es/**
 
-Conferidor en el navegador: **https://inematds.github.io/conferidor-da-venda/conferidor/**
+Conferidor en el navegador: **https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/conferidor/**
 
 ## Qué es
 
@@ -21,7 +21,7 @@ El conferidor responde en portugués: las preguntas y las respuestas aparecen en
 ## Pídeselo a tu IA
 
 ```
-Lee el repositorio https://github.com/inematds/conferidor-da-venda (el README y el archivo conferidor/regra.js). Explícame en lenguaje simple la diferencia entre venta interna e interestatal. No instales ni cambies nada antes de que yo diga que sí. Después pregúntame, de una en una: dónde compró el cliente, de qué Estado salió el producto, cómo lo recibió, de qué Estado es la factura y quién compró. Con las respuestas, di cuál es el resultado de la regla del kit, muestra el enlace de la fuente y escribe el mensaje que le envío a mi contador. No digas que una operación está permitida ni calcules mi impuesto: eso le corresponde al contador.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-conferidor-da-venda (el README y el archivo conferidor/regra.js). Explícame en lenguaje simple la diferencia entre venta interna e interestatal. No instales ni cambies nada antes de que yo diga que sí. Después pregúntame, de una en una: dónde compró el cliente, de qué Estado salió el producto, cómo lo recibió, de qué Estado es la factura y quién compró. Con las respuestas, di cuál es el resultado de la regla del kit, muestra el enlace de la fuente y escribe el mensaje que le envío a mi contador. No digas que una operación está permitida ni calcules mi impuesto: eso le corresponde al contador.
 ```
 
 ## Cuánto cuesta
@@ -51,7 +51,7 @@ Este kit sirve para que descubras si una venta es interna o interestatal y llegu
 Para usarlo en el navegador no hay nada que instalar. Para la terminal y las pruebas, Node.js 18 o más reciente (probado en Linux). Sin dependencias.
 
 ```bash
-git clone https://github.com/inematds/conferidor-da-venda && cd conferidor-da-venda
+git clone https://github.com/linnoff88-dev/arckhe-conferidor-da-venda && cd conferidor-da-venda
 node --test tests/regra.test.js
 node confere.js --compra loja --saida SP --entrega mao --nota SC
 node confere.js --exemplo

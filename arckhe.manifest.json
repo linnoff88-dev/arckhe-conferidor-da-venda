@@ -1,0 +1,43 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-conferidor-da-venda",
+ "nucleo": "N10",
+ "pilar": "",
+ "camada": "projeto",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "kit",
+  "curso",
+  "guia-trilingue"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-8020",
+  "arckhe-acervo-reforma",
+  "arckhe-agencia-japa"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 51360,
+  "rota_conteudo": "guia/en/index.html",
+  "guia_en": true,
+  "guia_es": true,
+  "testes": true,
+  "codigo": true,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 20,
+  "descoberta": 20,
+  "executabilidade": 20,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 80
+ },
+ "origem": "reconciliado-2026-12-25",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Negócios / Marketing / Consultoria com IA"
+}

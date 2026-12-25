@@ -1,14 +1,14 @@
 # Conferidor da venda: the tablet trick, what's true and where the risk is
 
-[![Conferidor da venda](guia/assets/banner-en.jpg)](https://inematds.github.io/conferidor-da-venda/guia/en/)
+[![Conferidor da venda](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/conferidor-da-venda/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/guia/en/**
 
-Conferidor in the browser: **https://inematds.github.io/conferidor-da-venda/conferidor/**
+Conferidor in the browser: **https://linnoff88-dev.github.io/arckhe-conferidor-da-venda/conferidor/**
 
 ## What it is
 
@@ -19,7 +19,7 @@ A video promises to swap 18% ICMS, Brazil's state tax on sales, for 1.4% just by
 ## Ask your AI
 
 ```
-Read the repository https://github.com/inematds/conferidor-da-venda (the README and the file conferidor/regra.js). Explain to me in plain language the difference between an in-state sale and an interstate sale. Do not install or change anything before I say yes. Then ask me, one at a time: where the customer bought, which state the product left from, how the customer received it, which state the invoice is from and who bought it. With the answers, tell me the result of the kit's rule, show the link to the source and write the message I will send to my accountant. Do not say that an operation is allowed and do not calculate my tax: that is up to the accountant.
+Read the repository https://github.com/linnoff88-dev/arckhe-conferidor-da-venda (the README and the file conferidor/regra.js). Explain to me in plain language the difference between an in-state sale and an interstate sale. Do not install or change anything before I say yes. Then ask me, one at a time: where the customer bought, which state the product left from, how the customer received it, which state the invoice is from and who bought it. With the answers, tell me the result of the kit's rule, show the link to the source and write the message I will send to my accountant. Do not say that an operation is allowed and do not calculate my tax: that is up to the accountant.
 ```
 
 ## How much it costs
@@ -49,7 +49,7 @@ This toolkit helps you find out whether a sale is in-state or interstate and get
 To use it in the browser, there is nothing to install. For the terminal and the tests, Node.js 18 or newer (tested on Linux). No dependencies.
 
 ```bash
-git clone https://github.com/inematds/conferidor-da-venda && cd conferidor-da-venda
+git clone https://github.com/linnoff88-dev/arckhe-conferidor-da-venda && cd conferidor-da-venda
 node --test tests/regra.test.js
 node confere.js --compra loja --saida SP --entrega mao --nota SC
 node confere.js --exemplo
